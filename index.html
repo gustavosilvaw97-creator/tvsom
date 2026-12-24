@@ -122,6 +122,13 @@ header.top nav a:hover{color:var(--sky)}
 </style>
 <div class="tick" aria-hidden="true"><div id="tk1"></div></div>
 <style>
+.irt{background:var(--ink);padding:22px max(5vw,18px)}.irt a{max-width:1240px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:18px;color:#fff;text-decoration:none}
+.irt b{display:block;font-size:clamp(20px,2.4vw,28px);font-weight:800;line-height:1.2}.irt small{display:block;font-size:15px;color:#c9d0d6;margin-top:4px}
+.irt i{font-style:normal;flex:none;background:var(--blue);color:var(--ink);font-weight:700;font-size:15px;padding:14px 26px;border-radius:99px}.irt a:hover i{background:#fff}
+@media(max-width:560px){.irt a{flex-direction:column;align-items:stretch}.irt i{text-align:center}}
+</style>
+<div class="irt"><a href="#tecnico"><span><b>Detalhamento técnico</b><small>Medidas e materiais do luminoso e da logo interna</small></span><i>Ver detalhamento ↓</i></a></div>
+<style>
 .dn{position:relative;margin-top:30px;aspect-ratio:1682/937;background:#000;overflow:hidden}
 .dn img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #nt{opacity:0;transition:opacity 1.2s}.dn.n #nt{opacity:1}
