@@ -185,10 +185,10 @@ header.top nav a:hover{color:var(--sky)}
 <section class="band dk" id="recepcao"><div class="wrap">
   <div class="kick">Recepção</div>
   <h2>A logo na <b>parede do balcão</b></h2>
-  <div class="dt"><img src="img/interna.jpg" alt="Logo da TV SOM acesa na parede vermelha da recepção"><ol>
-    <li><div><b>2,20 × 0,75 m</b>Na parede vermelha, atrás do balcão.</div></li>
+  <div class="dt"><img src="img/recepcao.jpg" alt="Logo da TV SOM na parede vermelha da recepção"><ol>
+    <li><div><b>1,80 × 0,61 m</b>Na parede vermelha, atrás do balcão.</div></li>
     <li><div><b>Fundo branco</b>Para o vermelho do TV não sumir na parede vermelha.</div></li>
-    <li><div><b>Acesa por dentro</b>LED com luz por igual em toda a logo.</div></li>
+    <li><div><b>Acrílico ou ACM recortado</b>Sem iluminação na logo.</div></li>
   </ol></div>
   <p style="color:#c9d0d6;font-size:14px;margin:18px 0 0">Imagem ilustrativa. A medida é conferida no local antes da produção.</p>
 </div></section>
@@ -231,7 +231,7 @@ header.top nav a:hover{color:var(--sky)}
   <div class="kick">Investimento</div>
   <h2>O valor da <b>proposta</b></h2>
   <p class="lead">Um valor só para as duas partes, com material, fabricação e instalação.</p>
-  <div class="inv"><div class="card"><div class="n">Parte 1</div><h3>Luminoso da fachada</h3><ul><li>3,61 × 1,20 m, com 10 cm de profundidade</li><li>Letras em branco e vermelho, acesas</li><li>Acende sozinho quando escurece</li></ul></div><div class="card"><div class="n">Parte 2</div><h3>Logo interna</h3><ul><li>2,20 × 0,75 m, na parede do balcão</li><li>Fundo branco e LED por dentro</li></ul></div></div>
+  <div class="inv"><div class="card"><div class="n">Parte 1</div><h3>Luminoso da fachada</h3><ul><li>3,61 × 1,20 m, com 10 cm de profundidade</li><li>Letras em branco e vermelho, acesas</li><li>Acende sozinho quando escurece</li></ul></div><div class="card"><div class="n">Parte 2</div><h3>Logo interna</h3><ul><li>1,80 × 0,61 m, na parede do balcão</li><li>Acrílico ou ACM recortado, com fundo branco</li><li>Sem iluminação</li></ul></div></div>
   <div class="sum" style="margin-top:4px"><span>Luminoso da fachada + logo interna</span><b>R$ 9.900,00</b><span>Tudo fabricado e instalado</span><a class="btn p" id="ap1" target="_blank" rel="noopener" href="#" style="position:relative;margin-top:16px;min-height:54px">Aprovar proposta</a></div>
   <div class="cta"><a class="btn g" id="ofe" target="_blank" rel="noopener" href="#">Fazer uma oferta</a></div>
   <p class="note">Os botões abrem uma conversa no WhatsApp da Oficina OLLI: (62) 99900-5775.</p>
@@ -266,7 +266,7 @@ header.top nav a:hover{color:var(--sky)}
   </style>
   <div class="ori"><h3>O que precisa estar pronto</h3>
     <ol>
-      <li><b>Pontos de energia</b>Um atrás do luminoso, na telha da frente, e um atrás da logo interna, feitos pelo eletricista.</li>
+      <li><b>Ponto de energia</b>Um atrás do luminoso, na telha da frente, feito pelo eletricista.</li>
       <li><b>Visita da OLLI</b>Para medir a telha e ver onde prender a caixa.</li>
     </ol>
   </div>
@@ -292,7 +292,7 @@ const H=[
  {img:'noite',p:'62% 20%',o:'60% 20%',z:1,n:'A fachada',t:'A nova <b>fachada</b>.',d:'Uma caixa luminosa com a marca da TV SOM, no centro da telha da frente.'},
  {img:'z-dia',p:'50% 50%',o:'50% 50%',z:1.04,n:'De dia',t:'De dia, <b>aparece</b>.',d:'Fundo azul escuro, com as letras em branco e vermelho.'},
  {img:'z-fachada',p:'50% 50%',o:'50% 50%',z:1.04,n:'De noite',t:'De noite, <b>acende</b>.',d:'As letras acendem inteiras e dá para ler de longe.'},
- {img:'interna',p:'46% 20%',o:'50% 14%',z:1.05,n:'A recepção',t:'A logo da <b>recepção</b>.',d:'2,20 m na parede do balcão, com fundo branco e LED por dentro.'}];
+ {img:'recepcao',p:'46% 20%',o:'50% 14%',z:1.05,n:'A recepção',t:'A logo da <b>recepção</b>.',d:'1,80 m na parede do balcão, em acrílico ou ACM recortado, com fundo branco e sem iluminação.'}];
 $('#slides').innerHTML=H.map((h,k)=>`<div class="sl${k?'':' on'}"><img src="img/${h.img}.jpg" alt="" style="--p:${h.p};--o:${h.o};--z:${h.z}"></div>`).join('');
 $('#hd').innerHTML=H.map((h,k)=>`<span class="${k?'':'on'}">${h.n}</span>`).join('');$('#hp').textContent=H[0].d;
 const sls=[...document.querySelectorAll('#slides .sl')],dts=[...document.querySelectorAll('#hd span')],hs=$('#historia');let hc=0;
@@ -303,8 +303,8 @@ const tk=a=>a.map(x=>`<span>${x}</span><span><i>●</i></span>`).join('').repeat
 $('#tk1').innerHTML=tk(['TV SOM','DESDE 1960','CAIXA LUMINOSA','ACM E ACRÍLICO','ACENDE SOZINHA']);$('#tk2').innerHTML=tk(['OFICINA OLLI','TV SOM','AGORA ACESA']);
 const dn=v=>{$('#dn').classList.toggle('n',v);$('#bN').setAttribute('aria-pressed',v);$('#bD').setAttribute('aria-pressed',!v)};$('#bD').onclick=()=>dn(false);$('#bN').onclick=()=>dn(true);
 const li=(i,a)=>a.map(p=>`<li><i>${i?'✓':'—'}</i><div><b>${p[0]}</b><br><span style="color:var(--soft);font-size:15px">${p[1]}</span></div></li>`).join('');
-$('#li1').innerHTML=li(1,[['Luminoso da fachada','3,61 × 1,20 m, em ACM azul brilho, com letras em acrílico branco e vermelho.'],['Logo interna','2,20 × 0,75 m, com fundo branco e LED por dentro.'],['Relé fotocélula','Liga e desliga a luz da fachada sozinho.'],['Fabricação e instalação','Com as medidas conferidas no local.']]);
-$('#li2').innerHTML=li(0,[['Telha da fachada e pintura','Já estão prontas no local.'],['Pontos de energia','Ficam com o eletricista. A OLLI liga nos pontos prontos.'],['Placa da entrada','Pode ser orçada à parte.'],['Móveis e iluminação da loja','Aparecem só para mostrar o conjunto.']]);
+$('#li1').innerHTML=li(1,[['Luminoso da fachada','3,61 × 1,20 m, em ACM azul brilho, com letras em acrílico branco e vermelho.'],['Logo interna','1,80 × 0,61 m, em acrílico ou ACM recortado, com fundo branco e sem iluminação.'],['Relé fotocélula','Liga e desliga a luz da fachada sozinho.'],['Fabricação e instalação','Com as medidas conferidas no local.']]);
+$('#li2').innerHTML=li(0,[['Telha da fachada e pintura','Já estão prontas no local.'],['Ponto de energia da fachada','Fica com o eletricista. A OLLI liga no ponto pronto.'],['Iluminação na logo interna','A logo da recepção vai sem luz.'],['Placa da entrada','Pode ser orçada à parte.'],['Móveis e iluminação da loja','Aparecem só para mostrar o conjunto.']]);
 const wa=t=>'https://wa.me/'+WHATS+'?text='+encodeURIComponent(t);
 $('#ap1').href=wa('Olá, Gustavo! Vi a proposta da TV SOM e quero aprovar o luminoso da fachada e a logo interna, R$ 9.900,00.');$('#ofe').href=wa('Olá, Gustavo! Vi a proposta da TV SOM e quero fazer uma oferta.');
 const lb=$('#lbx');document.addEventListener('click',e=>{const t=e.target;if(t.tagName==='IMG'&&t.closest('.cmp,.dt')){lb.querySelector('img').src=t.src;lb.classList.add('on')}});lb.onclick=()=>lb.classList.remove('on');
