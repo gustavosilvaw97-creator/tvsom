@@ -3,21 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TV SOM · Fachada | Oficina OLLI</title>
-<meta name="description" content="Proposta de comunicação visual da TV SOM, pela Oficina OLLI.">
+<title>TV SOM · Fachada e logo interna | Oficina OLLI</title>
+<meta name="description" content="Luminoso da fachada e logo interna da TV SOM, pela Oficina OLLI.">
 <meta name="robots" content="noindex,nofollow">
 <meta property="og:type" content="website">
-<meta property="og:title" content="TV SOM · Fachada | Oficina OLLI">
-<meta property="og:description" content="Proposta de comunicação visual da fachada, pela Oficina OLLI.">
-<meta property="og:image" content="https://tvsom.oficinaolli.com/img/thumb.jpg">
+<meta property="og:title" content="TV SOM · Fachada e logo interna | Oficina OLLI">
+<meta property="og:description" content="Proposta do luminoso da fachada e da logo interna, pela Oficina OLLI.">
+<meta property="og:image" content="https://tvsom.oficinaolli.com/img/previa.jpg">
 <meta property="og:url" content="https://tvsom.oficinaolli.com/">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='3' width='18' height='26' fill='none' stroke='%23ffcc00' stroke-width='5'/%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: frases curtas e diretas, títulos fortes com uma palavra marcada em amarelo.
-   IDEA: apresentação corporativa: fotos do prédio em preto e branco ao fundo, blocos preto, amarelo e cinza, números em círculos.
-   COLOUR and TYPE: preto, branco, cinza e o amarelo da OLLI como destaque; verde e lima só nas imagens e amostras do projeto; Inter pesada nos títulos.
-   LAYOUT: capa escura com o título entre colchetes amarelos, capítulos com a foto em diagonal, seções claras e escuras alternadas. */
 :root{color-scheme:light;--bg:#ffffff;--bg2:#ececec;--ink:#111214;--soft:#555a60;--line:#d6d8db;--blue:#ffcc00;--navy:#111214;--sky:#ffcc00;--tint:#ffcc00;--dark:#0e0f11;--green:#007940;--lime:#c5e838;--olli:#ffcc00;--sand:#ffcc00}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -66,7 +62,7 @@ svg.olli{width:40px;height:30px;display:block;color:#fff}
   <div class="bgp" aria-hidden="true"><img src="img/noite.jpg" alt=""></div>
   <div style="position:relative">
     <svg class="olli" viewBox="0 0 2420 1790" role="img" aria-label="Oficina OLLI"><use href="#olli"/></svg>
-    <div class="frame"><h1>A nova cara da<b>TV SOM</b></h1><i class="rule"></i><div class="sub">Proposta de comunicação visual</div></div>
+    <div class="frame"><h1>A nova cara da<b>TV SOM</b></h1><i class="rule"></i><div class="sub">Luminoso da fachada e logo interna</div></div>
     <div class="brands"><span>Preparada para Túlio</span></div>
     <div class="row"><button class="btn p" id="eSom">Entrar na apresentação</button><button class="btn g" id="eMudo">Entrar sem som</button></div>
     <div class="hint">♪ Melhor com som</div>
@@ -88,7 +84,7 @@ header.top nav a:hover{color:var(--sky)}
 <div id="prog"></div>
 <header class="top">
   <a class="id" href="#topo"><svg class="olli" viewBox="0 0 2420 1790" role="img" aria-label="Oficina OLLI"><use href="#olli"/></svg><span>Oficina OLLI<br>Proposta TV SOM</span></a>
-  <nav><a href="#fachada">A fachada</a><a href="#noite">Dia e noite</a><a href="#tamanhos">Dois tamanhos</a><a href="#servico">O serviço</a><a href="#investimento">Investimento</a><a href="#incluso">O que está incluso</a></nav>
+  <nav><a href="#noite">Dia e noite</a><a href="#video">Vídeo</a><a href="#cores">As cores</a><a href="#recepcao">Recepção</a><a href="#medidas">Medidas</a><a href="#investimento">Investimento</a><a href="#incluso">O que está incluso</a></nav>
   <a id="pdf" href="Proposta-TV-SOM-Oficina-OLLI.pdf" download target="_blank" rel="noopener" aria-label="Baixar a proposta em PDF">↓ <span>Baixar proposta</span><b>PDF</b></a>
   <button id="som" aria-pressed="false">♪ Som</button>
 </header>
@@ -126,37 +122,6 @@ header.top nav a:hover{color:var(--sky)}
 </style>
 <div class="tick" aria-hidden="true"><div id="tk1"></div></div>
 <style>
-.ex{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:22px;margin-top:30px}
-@media(max-width:900px){.ex{grid-template-columns:minmax(0,1fr)}}
-.stage{position:relative;aspect-ratio:1682/937;overflow:hidden;background:#000;cursor:zoom-out;box-shadow:0 0 0 4px rgba(255,255,255,.12)}
-.stage .zm{position:absolute;inset:0;transition:transform 1.2s cubic-bezier(.2,.7,.1,1)}
-.stage .zm img{width:100%;height:100%;object-fit:cover}
-.hs{position:absolute;width:36px;height:36px;margin:-18px 0 0 -18px;border-radius:50%;border:3px solid #fff;background:var(--blue);color:var(--ink);font:700 14px Inter,sans-serif;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.5);transition:opacity .4s}
-.hs.on,.hs:hover{background:#fff;color:var(--navy)}
-.hs.o{background:#8a8f95;color:#fff}
-.stage.z .hs{opacity:0;pointer-events:none}
-.info{padding:26px;display:flex;flex-direction:column;gap:12px;background:#fff;color:var(--ink);border-radius:26px}
-.info .cnt{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);font-weight:700}
-.info h3{font-size:22px;font-weight:800}
-.band.dk .info .lead{color:var(--soft)}
-.tag{align-self:flex-start;padding:5px 14px;border-radius:99px;font-size:12px;font-weight:700}
-.tag.in{background:var(--blue);color:var(--ink)}.tag.out{background:var(--bg2);color:var(--soft)}
-.ctl{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
-.ctl button{min-height:44px;min-width:44px;padding:0 18px;border:2px solid var(--ink);border-radius:99px;background:none;color:var(--ink);font:700 13px Inter,sans-serif;cursor:pointer}
-.ctl button.p{background:var(--blue);border-color:var(--blue);color:var(--ink)}
-</style>
-<section class="band dk" id="fachada"><div class="wrap">
-  <div class="kick">A fachada</div>
-  <h2>Cada parte no <b>seu lugar</b></h2>
-  <p class="lead">Toque nos números para chegar perto de cada parte, ou faça o tour. Os pontos amarelos entram na proposta; os cinza aparecem só para mostrar o conjunto.</p>
-  <div class="ex">
-    <div class="stage" id="stage"><div class="zm" id="zm"><img src="img/noite.jpg" alt="Fachada da TV SOM à noite, com os pontos de detalhe"></div></div>
-    <div class="info" aria-live="polite"><div class="cnt" id="ic">Toque em um número</div><span class="tag in" id="ig">Incluso</span><h3 id="it">A fachada inteira</h3><p class="lead" id="id" style="margin:0">Cada ponto mostra o material, a medida e se ele entra nesta proposta.</p>
-      <div class="ctl"><button class="p" id="tour">Fazer o tour</button><button id="pv" aria-label="Detalhe anterior">‹</button><button id="nx" aria-label="Próximo detalhe">›</button><button id="rs">Ver inteira</button></div></div>
-  </div>
-  <p class="note">Imagem ilustrativa do projeto de arquitetura.</p>
-</div></section>
-<style>
 .dn{position:relative;margin-top:30px;aspect-ratio:1682/937;background:#000;overflow:hidden}
 .dn img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #nt{opacity:0;transition:opacity 1.2s}.dn.n #nt{opacity:1}
@@ -167,65 +132,76 @@ header.top nav a:hover{color:var(--sky)}
 <section class="band" id="noite"><div class="wrap">
   <div class="kick">Dia e noite</div>
   <h2>De dia chama atenção, <b>de noite acende</b></h2>
-  <p class="lead">A frente da logo é iluminada por dentro e um segundo LED, atrás dela, faz o brilho em volta. Com o relé fotocélula, ela acende sozinha quando escurece.</p>
-  <div class="dn n" id="dn"><img src="img/dia.jpg" alt="Fachada da TV SOM de dia"><img id="nt" src="img/noite.jpg" alt="Fachada da TV SOM à noite, com a logo acesa"></div>
+  <p class="lead">De noite só as letras e as faixas acendem, e a caixa azul segura o fundo escuro. Com o relé fotocélula, ela acende sozinha quando escurece.</p>
+  <div class="dn n" id="dn"><img src="img/dia.jpg" alt="Fachada da TV SOM de dia"><img id="nt" src="img/noite.jpg" alt="Fachada da TV SOM à noite, com o luminoso aceso"></div>
   <div class="sw"><button id="bD" aria-pressed="false">Ver de dia</button><button id="bN" aria-pressed="true">Ver de noite</button></div>
+  <p class="note">Imagens ilustrativas, feitas sobre o projeto de arquitetura. A loja aparece só para mostrar o conjunto.</p>
 </div></section>
 <style>
-.op{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:30px}
-.op article{background:#fff;color:var(--ink);display:flex;flex-direction:column}.op img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:74% 0;cursor:zoom-in}
-.op .tx{padding:22px;display:flex;flex-direction:column;gap:4px}.op .o{align-self:flex-start;background:var(--blue);padding:5px 14px;border-radius:99px;font-weight:700;font-size:13px}
-.op h3{font-size:22px;font-weight:800;margin-top:8px}.op .md{font-size:17px;color:var(--soft)}.op .vl{font-size:clamp(27px,3.8vw,44px);font-weight:800;line-height:1.15;margin-top:6px;white-space:nowrap}
-.op .ec{align-self:flex-start;margin-top:8px;font-weight:700;padding:6px 12px;background:var(--bg2)}.op article:nth-child(2) .ec{background:var(--blue)}
-.esc{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:26px;margin-top:22px;background:#fff;color:var(--ink);padding:22px;align-items:center}
-.esc h3{font-size:21px;font-weight:800}.esc ul{margin:12px 0 0;padding-left:20px}.esc li{margin:8px 0}.esc .df{margin:16px 0 0;background:var(--blue);padding:12px 16px;font-weight:700;font-size:18px}
-@media(max-width:780px){.op,.esc{grid-template-columns:minmax(0,1fr)}.esc{padding:16px}}
+.vd{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:30px}
+@media(max-width:860px){.vd{grid-template-columns:minmax(0,1fr)}}
+.vd figure{margin:0;background:#fff;color:var(--ink)}.vd video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.vd figcaption{padding:16px 20px;font-size:16px}.vd figcaption b{display:block;font-size:20px;font-weight:800}
 </style>
-<section class="band dk" id="tamanhos"><div class="wrap">
-  <div class="kick">Dois tamanhos</div>
-  <h2>A mesma logo, <b>em dois tamanhos</b></h2>
-  <p class="lead">O tamanho muda só na logo da fachada. A logo interna e a placa da entrada são iguais nas duas opções.</p>
-  <div class="op"><article><img src="img/tam-445.jpg" alt="Opção 1: logo da fachada com 4,45 × 1,48 m"><div class="tx"><span class="o">Opção 1</span><h3>Tamanho do projeto</h3><span class="md">Logo da fachada com 4,45 × 1,48 m</span><span class="vl">R$ 15.350,00</span><span class="ec">A maior presença na fachada</span></div></article><article><img src="img/tam-335.jpg" alt="Opção 2: logo da fachada com 3,35 × 1,12 m"><div class="tx"><span class="o">Opção 2</span><h3>Tamanho menor</h3><span class="md">Logo da fachada com 3,35 × 1,12 m</span><span class="vl">R$ 14.350,00</span><span class="ec">Economia de R$ 1.000,00</span></div></article></div>
-  <div class="esc"><div><svg viewBox="-4 -4 802 538" role="img" aria-label="Os dois tamanhos em escala na faixa de 7,94 por 2,00 m" style="width:100%;height:auto;display:block;font-family:Inter,sans-serif"><g transform="translate(0 0)"><rect width="794" height="200" fill="#a9cde6"/><path d="M14 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M36 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M58 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M80 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M102 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M124 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M146 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M168 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M190 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M212 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M234 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M256 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M278 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M300 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M322 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M344 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M366 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M388 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M410 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M432 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M454 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M476 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M498 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M520 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M542 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M564 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M586 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M608 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M630 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M652 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M674 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M696 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M718 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M740 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M762 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M784 0V200" stroke="#7fa9c9" stroke-width="2"/><image href="img/logo-m.png" x="174.5" y="25.9" width="445" height="148.1"/><path d="M174.5 216H619.5M174.5 210V222M619.5 210V222" stroke="#111214" stroke-width="2" fill="none"/><text x="397.0" y="250" font-size="32" font-weight="700" text-anchor="middle" fill="#111214">4,45 m</text></g><g transform="translate(0 274)"><rect width="794" height="200" fill="#a9cde6"/><path d="M14 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M36 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M58 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M80 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M102 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M124 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M146 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M168 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M190 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M212 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M234 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M256 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M278 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M300 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M322 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M344 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M366 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M388 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M410 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M432 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M454 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M476 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M498 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M520 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M542 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M564 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M586 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M608 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M630 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M652 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M674 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M696 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M718 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M740 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M762 0V200" stroke="#7fa9c9" stroke-width="2"/><path d="M784 0V200" stroke="#7fa9c9" stroke-width="2"/><image href="img/logo-m.png" x="229.5" y="44.2" width="335" height="111.5"/><path d="M229.5 216H564.5M229.5 210V222M564.5 210V222" stroke="#111214" stroke-width="2" fill="none"/><text x="397.0" y="250" font-size="32" font-weight="700" text-anchor="middle" fill="#111214">3,35 m</text></g></svg></div><div><h3>O que muda entre as duas</h3><ul><li>A menor tem 1,10 m a menos de largura e 43% menos área.</li><li>Ela leva menos LED e menos adesivo.</li><li>O material, a luz e o acabamento são os mesmos.</li><li>A maior aparece de mais longe e ocupa melhor a faixa de 7,94 m.</li></ul><p class="df">Com a opção 2, você economiza R$ 1.000,00</p></div></div>
-  <p class="note">Imagens simuladas sobre o projeto de arquitetura. O desenho mostra as duas logos em escala na faixa da frente, de 7,94 × 2,00 m.</p>
-</div></section>
-<style>
-.mk{margin:34px 0 16px 16px;background:#000;box-shadow:-16px 16px 0 0 var(--blue)}
-.mk img{width:100%;cursor:zoom-in}
-.parts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:34px}
-@media(max-width:900px){.parts{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.parts{grid-template-columns:minmax(0,1fr)}}
-.part{background:var(--bg);display:flex;flex-direction:column;box-shadow:0 6px 24px rgba(0,0,0,.1)}
-.part .ph{position:relative;aspect-ratio:4/3;background:#000}
-.part .ph img{width:100%;height:100%;object-fit:cover;cursor:zoom-in}
-.part .nb{position:absolute;left:18px;bottom:-21px;min-width:46px;height:46px;padding:0 14px;border-radius:99px;border:4px solid #fff;background:var(--blue);color:var(--ink);font-weight:700;display:grid;place-items:center;font-size:15px;box-shadow:0 3px 10px rgba(0,0,0,.25)}
-.part .tx{padding:34px 20px 20px;display:flex;flex-direction:column;gap:8px}
-.part h3{font-size:18px;font-weight:800}
-.part p{margin:0;color:var(--soft);font-size:15px}
-.part dl{margin:4px 0 0}
-.part dl div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:14px}
-.part dt{color:var(--soft);font-weight:700;font-size:12px;padding-top:1px}.part dd{margin:0}
-.loc{display:inline-flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:18px;padding:10px 18px;border-radius:99px;background:var(--ink);color:#fff;font-size:14px}
-.loc b{font-size:12px;color:var(--sky)}
-</style>
-<section class="band" id="servico" style="background:var(--bg2)"><div class="wrap">
-  <div class="kick">O serviço</div>
-  <h2>O que é <b>cada parte</b></h2>
-  <p class="lead">A imagem marca onde entra o trabalho da Oficina OLLI. Em cada quadro, a parte ampliada, o material, a medida e o que fica por nossa conta.</p>
-  <figure class="mk"><img src="img/marcada.jpg" alt="Fachada com as três partes do serviço marcadas: logo da fachada, logo interna e placa da entrada"></figure>
-  <div class="parts">
-    <article class="part"><div class="ph"><img loading="lazy" src="img/z-fachada.jpg" alt="Logo TV SOM acesa na fachada"><span class="nb">1</span></div><div class="tx"><h3>Logo da fachada</h3><p>A logo completa, com a faixa “Desde 1960 | Eletrônica”.</p>
-      <dl><div><dt>Material</dt><dd>Caixa com face em acrílico, lateral em ACM, LED por dentro e LED atrás para o brilho em volta</dd></div><div><dt>Medida</dt><dd>4,45 × 1,48 m ou 3,35 × 1,12 m</dd></div><div><dt>Nossa parte</dt><dd>Fabricar, instalar e ligar no ponto de energia deixado no local</dd></div></dl></div></article>
-    <article class="part"><div class="ph"><img loading="lazy" src="img/z-interna.jpg" alt="Simulação da logo interna com fundo branco e LED na parede vermelha"><span class="nb">2</span></div><div class="tx"><h3>Logo interna</h3><p>Na parede vermelha atrás do balcão, com fundo branco para a logo se destacar.</p>
-      <dl><div><dt>Material</dt><dd>Caixa com face em acrílico, lateral em ACM e LED por dentro</dd></div><div><dt>Medida</dt><dd>2,20 × 0,75 m</dd></div><div><dt>Nossa parte</dt><dd>Fabricar, instalar e ligar no ponto de energia deixado na parede</dd></div></dl></div></article>
-    <article class="part"><div class="ph"><img loading="lazy" src="img/z-placa.jpg" alt="Placa de acrílico entre as duas portas"><span class="nb">3</span></div><div class="tx"><h3>Placa da entrada</h3><p>Entre as duas portas, com os serviços, o horário e o contato da loja.</p>
-      <dl><div><dt>Material</dt><dd>Acrílico cristal com adesivo recortado e prolongadores em inox</dd></div><div><dt>Medida</dt><dd>0,90 × 1,50 m, aproximada</dd></div><div><dt>Nossa parte</dt><dd>Montar a arte com o texto que você aprovar, fabricar e instalar</dd></div></dl></div></article>
+<section class="band dk" id="video"><div class="wrap">
+  <div class="kick">Vídeo</div>
+  <h2>Veja a fachada <b>acendendo</b></h2>
+  <div class="vd">
+    <figure><video src="video/acende.mp4" poster="img/capa-acende.jpg" controls playsinline preload="metadata"></video><figcaption><b>Do dia para a noite</b>O luminoso acende quando escurece.</figcaption></figure>
   </div>
-  <p class="note">Imagens ilustrativas do projeto de arquitetura; a logo interna é uma simulação sobre a imagem do projeto. As medidas são conferidas no local antes da produção.</p>
 </div></section>
-<div id="lbx" role="dialog" aria-label="Imagem em tela cheia"><img alt=""></div>
-<style>#lbx{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.94);display:none;place-items:center;padding:14px;cursor:zoom-out}#lbx.on{display:grid}#lbx img{max-height:94vh;background:#fff}</style>
+<style>
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:30px}
+.cmp figure{margin:0;background:var(--bg2)}.cmp img{width:100%;aspect-ratio:1440/680;object-fit:cover}
+.cmp figcaption{padding:16px 20px}.cmp figcaption b{display:block;font-size:20px;font-weight:800}
+.cmp .novo{background:var(--ink);color:#fff}.cmp .novo figcaption b{color:var(--sky)}
+.pq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:30px 0 0;padding:0;list-style:none}
+.pq li{border-top:6px solid var(--blue);padding-top:14px;color:var(--soft)}.pq b{display:block;color:var(--ink);font-size:19px;font-weight:800;margin-bottom:4px}
+@media(max-width:780px){.cmp,.pq{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="cores"><div class="wrap">
+  <div class="kick">As cores</div>
+  <h2>Por que invertemos <b>as cores</b></h2>
+  <p class="lead">No projeto, o SOM era azul num fundo branco. Na caixa luminosa, o fundo fica azul e o SOM fica branco.</p>
+  <div class="cmp">
+    <figure><img src="img/antes.jpg" alt="Logo do projeto, com letras azuis e fundo branco aceso"><figcaption><b>No projeto</b>SOM em azul, com o fundo branco aceso.</figcaption></figure>
+    <figure class="novo"><img src="img/depois.jpg" alt="Caixa luminosa com letras brancas e vermelhas em fundo azul"><figcaption><b>Na caixa luminosa</b>SOM em branco, com o fundo azul apagado.</figcaption></figure>
+  </div>
+  <ul class="pq">
+    <li><b>O branco enxerga melhor</b>Aceso, ele é a cor mais clara do acrílico. O nome fica limpo e dá para ler de longe.</li>
+    <li><b>O azul aceso escurece</b>O acrílico azul segura muita luz. De noite, a letra azul some mais rápido que a branca.</li>
+    <li><b>A marca continua a mesma</b>O desenho, o vermelho do TV e as faixas são os da sua logo.</li>
+  </ul>
+</div></section>
+<style>
+.dt{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:26px;margin-top:30px;align-items:center}
+.dt img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.dt ol{list-style:none;margin:0;padding:0;counter-reset:p;display:grid;gap:18px}
+.dt li{counter-increment:p;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;color:#c9d0d6}
+.dt li:before{content:counter(p);width:42px;height:42px;border-radius:50%;background:var(--blue);color:var(--ink);font-weight:800;display:grid;place-items:center}
+.dt li b{display:block;color:#fff;font-size:18px;font-weight:800}
+@media(max-width:900px){.dt{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band dk" id="recepcao"><div class="wrap">
+  <div class="kick">Recepção</div>
+  <h2>A logo na <b>parede do balcão</b></h2>
+  <div class="dt"><img src="img/interna.jpg" alt="Logo da TV SOM acesa na parede vermelha da recepção"><ol>
+    <li><div><b>2,20 × 0,75 m</b>Na parede vermelha, atrás do balcão.</div></li>
+    <li><div><b>Fundo branco</b>Para o vermelho do TV não sumir na parede vermelha.</div></li>
+    <li><div><b>Acesa por dentro</b>LED com luz por igual em toda a logo.</div></li>
+  </ol></div>
+  <p style="color:#c9d0d6;font-size:14px;margin:18px 0 0">Imagem ilustrativa. A medida é conferida no local antes da produção.</p>
+</div></section>
+<section class="band" id="medidas"><div class="wrap">
+  <div class="kick">Medidas</div>
+  <h2>No centro da <b>telha da frente</b></h2>
+  <p class="lead">3,61 m de largura, 1,20 m de altura e 10 cm de profundidade.</p>
+  <div style="margin-top:26px"><svg viewBox="10 30 1005 268" role="img" aria-label="A caixa de 3,61 por 1,20 m na telha da frente" style="width:100%;height:auto;display:block;font-family:Inter,sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c8231b"/></marker><pattern id="h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#f3f3f1"/><path d="M0 0V8" stroke="#cfcfca" stroke-width="1.5"/></pattern></defs><rect x="20" y="40" width="984.6" height="248.0" fill="#a9cde6"/><path d="M41.1,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M62.2,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M83.2,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M104.3,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M125.4,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M146.5,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M167.6,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M188.6,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M209.7,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M230.8,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M251.9,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M273.0,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M294.0,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M315.1,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M336.2,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M357.3,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M378.4,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M399.4,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M420.5,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M441.6,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M462.7,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M483.8,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M504.8,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M525.9,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M547.0,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M568.1,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M589.2,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M610.2,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M631.3,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M652.4,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M673.5,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M694.6,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M715.6,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M736.7,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M757.8,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M778.9,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M800.0,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M821.0,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M842.1,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M863.2,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M884.3,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M905.4,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M926.4,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M947.5,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M968.6,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M989.7,40v248.0" stroke="#7fa9c9" stroke-width="1.6"/><path d="M335.2,204.7 288.6,204.7 296.1,184.0 295.7,184.0 308.4,149.6 344.0,149.6 353.4,112.2 412.3,112.2 448.8,112.2 458.6,112.2 460.7,107.3 461.8,105.0 463.1,102.9 464.5,100.9 466.0,99.1 467.8,97.4 469.6,95.8 471.5,94.4 473.6,93.2 475.8,92.1 478.0,91.2 480.3,90.5 482.7,90.0 485.2,89.7 487.6,89.6 615.7,89.6 609.8,112.2 616.0,112.2 621.3,112.2 625.9,112.2 629.9,112.2 633.5,112.2 637.0,112.2 640.6,112.2 644.4,112.2 648.6,112.2 653.5,112.2 659.2,112.2 665.9,112.2 673.7,112.2 683.0,112.2 674.7,149.5 736.0,149.5 729.6,170.8 730.1,170.8 719.8,204.7 662.3,204.7 660.7,212.1 660.8,212.1 655.3,238.4 641.1,238.4 633.3,238.4 613.7,238.4 594.5,238.4 575.5,238.4 556.8,238.4 538.2,238.4 519.7,238.4 501.2,238.4 482.7,238.4 464.2,238.4 445.5,238.4 426.5,238.4 407.3,238.4 387.8,238.4 367.9,238.4 372.4,204.7Z" fill="#2c3473" stroke="#0a1450" stroke-width="1"/><path fill-rule="evenodd" d="M411.2,147.2 408.9,147.2 397.0,203.2 396.8,203.8 396.6,204.3 396.3,204.9 396.0,205.4 417.3,205.4 416.9,204.7 416.5,204.0 416.3,203.2 416.2,202.4Z" fill="#fff"/><path fill-rule="evenodd" d="M362.4,194.5 366.0,178.9 307.0,178.9 301.4,194.5Z" fill="#d80a18"/><path fill-rule="evenodd" d="M370.6,157.8 314.4,157.8 308.5,173.8 367.1,173.8Z" fill="#fff"/><path fill-rule="evenodd" d="M360.2,120.4 439.7,120.4 442.9,169.8 468.8,109.9 469.5,108.4 470.4,106.9 471.4,105.6 472.4,104.3 473.6,103.1 474.9,102.1 476.2,101.1 477.6,100.3 479.1,99.5 480.6,98.9 482.2,98.4 483.9,98.1 485.6,97.9 487.3,97.8 603.4,97.8 598.6,116.5 495.7,116.5 493.8,116.6 492.1,117.0 490.5,117.8 489.0,118.7 487.7,119.9 486.6,121.3 485.7,122.9 450.5,201.9 422.3,201.9 416.9,141.0 403.9,141.0 390.9,201.9 365.7,201.9 378.6,141.0 355.0,141.0Z" fill="#d80a18"/><path fill-rule="evenodd" d="M511.2,147.0 531.0,147.0 531.4,145.3 531.8,143.6 532.2,141.9 532.5,140.2 532.8,138.4 533.0,136.7 533.0,134.9 532.9,133.2 532.6,131.4 531.6,128.7 530.2,126.4 528.3,124.4 526.0,122.8 523.5,121.6 520.7,120.6 517.8,120.0 514.7,119.6 511.6,119.5 508.5,119.6 505.5,119.9 502.6,120.4 500.0,121.1 497.6,122.0 496.0,122.6 494.5,123.4 493.1,124.2 491.7,125.2 490.3,126.2 489.0,127.3 487.9,128.5 486.5,130.1 485.3,131.9 484.1,133.8 483.0,135.8 482.1,137.8 481.2,140.0 480.6,142.2 480.0,144.5 479.7,146.7 479.5,148.9 479.6,151.2 479.9,153.3 480.4,155.4 481.2,157.4 482.0,158.8 482.9,160.2 483.9,161.4 485.0,162.6 486.2,163.7 487.5,164.7 488.8,165.7 490.1,166.6 497.8,171.8 499.0,172.6 500.2,173.5 501.2,174.5 502.1,175.6 502.7,177.1 503.0,178.7 502.9,180.4 502.5,182.2 501.8,183.8 500.9,185.3 499.8,186.6 498.6,187.6 497.4,188.2 496.0,188.6 494.6,188.8 493.2,188.6 491.3,187.8 490.3,186.6 490.0,185.0 490.1,183.3 490.4,181.5 490.7,180.2 491.0,178.9 491.3,177.6 491.6,176.3 470.8,176.3 470.3,177.9 469.9,179.6 469.4,181.3 469.1,183.0 468.8,184.8 468.6,186.6 468.5,188.3 468.6,190.0 468.9,191.7 469.8,194.5 471.3,197.0 473.2,199.0 475.4,200.6 478.0,201.9 480.9,202.9 483.9,203.6 487.1,204.0 490.3,204.1 493.5,204.0 496.6,203.7 499.6,203.3 502.4,202.7 504.8,202.0 506.5,201.4 508.2,200.7 509.8,199.9 511.3,199.0 512.8,198.0 514.2,196.9 515.5,195.7 517.1,194.1 518.5,192.3 519.8,190.4 521.0,188.2 522.0,185.9 522.9,183.6 523.7,181.2 524.2,178.7 524.5,176.2 524.6,173.8 524.5,171.4 524.1,169.1 523.4,166.9 522.4,164.9 521.4,163.4 520.3,162.1 519.1,160.8 517.7,159.7 516.3,158.6 514.9,157.6 506.2,151.6 505.0,150.8 503.7,149.8 502.5,148.8 501.6,147.5 501.1,146.1 500.9,144.5 501.0,142.8 501.5,141.2 502.2,139.7 503.2,138.4 504.3,137.4 505.5,136.7 506.8,136.3 508.1,136.1 509.5,136.2 511.3,136.9 512.3,138.1 512.6,139.8 512.5,141.6 512.1,143.6 511.6,145.4Z" fill="#fff"/><path fill-rule="evenodd" d="M585.6,161.3 589.1,145.8 589.5,144.3 589.8,142.6 590.1,141.0 590.2,139.4 590.4,137.8 590.3,136.1 590.2,134.5 589.7,131.8 588.8,129.4 587.6,127.4 586.1,125.6 584.4,124.1 582.5,122.8 580.4,121.8 578.2,121.0 575.8,120.4 573.4,120.0 570.9,119.8 568.5,119.6 566.0,119.6 563.6,119.7 561.3,119.9 559.1,120.3 556.9,120.8 554.7,121.5 552.7,122.3 550.6,123.2 548.7,124.3 546.9,125.5 545.1,126.9 543.5,128.4 542.0,130.0 540.6,131.8 539.4,133.7 538.3,135.7 537.6,137.3 536.9,138.9 536.4,140.6 535.9,142.2 535.4,143.9 534.9,145.5 534.5,147.2 534.1,148.9 528.1,174.2 527.7,175.9 527.3,177.6 526.9,179.3 526.6,181.0 526.3,182.7 526.2,184.5 526.1,186.2 526.3,189.0 526.8,191.5 527.6,193.8 528.7,195.8 530.1,197.5 531.7,199.0 533.5,200.3 535.4,201.4 537.6,202.3 539.8,203.0 542.2,203.5 544.6,203.8 547.1,204.0 549.6,204.0 553.4,203.9 557.0,203.4 560.3,202.7 563.3,201.8 566.1,200.6 568.7,199.1 571.0,197.4 573.1,195.4 575.0,193.2 576.7,190.6 578.2,187.8 579.5,184.8 580.7,181.4 581.7,177.8Z M550.8,162.4 554.5,147.0 554.9,145.2 555.4,143.5 556.0,141.8 556.8,140.2 557.8,138.8 559.0,137.7 560.5,136.8 562.4,136.2 563.5,136.1 564.5,136.0 565.5,136.1 566.5,136.3 568.2,137.1 569.2,138.3 569.6,139.9 569.7,141.6 569.4,143.4 569.1,145.2 568.7,146.7 568.4,148.3 568.0,149.9 567.7,151.4 567.4,153.0 562.2,174.8 561.9,176.4 561.5,178.0 561.1,179.6 560.6,181.2 560.0,182.8 559.3,184.3 558.4,185.6 557.3,186.8 556.0,187.7 554.5,188.4 553.2,188.7 551.9,188.8 550.7,188.8 549.4,188.5 547.8,187.7 546.9,186.5 546.4,185.1 546.3,183.5 546.4,181.9 546.8,180.2 547.1,178.7 549.9,166.3 550.2,165.3 550.4,164.4 550.6,163.4Z" fill="#fff"/><path fill-rule="evenodd" d="M671.1,120.5 645.6,120.5 624.9,161.7 621.6,120.5 599.0,120.5 579.9,201.9 598.4,201.9 607.4,160.5 611.7,201.9 621.9,201.9 644.2,158.1 634.5,201.9 652.9,201.9Z" fill="#fff"/><path fill-rule="evenodd" d="M717.3,179.0 662.1,179.0 658.6,194.5 712.6,194.5Z" fill="#fff"/><path fill-rule="evenodd" d="M723.2,157.7 666.8,157.7 663.2,173.8 718.3,173.8Z" fill="#d80a18"/><path fill-rule="evenodd" d="M379.3,212.9 377.6,229.3 382.7,229.3 384.9,229.1 386.8,228.4 388.4,227.4 389.8,226.1 390.8,224.5 391.4,222.9 391.8,221.1 391.8,219.4 391.5,217.7 390.8,216.2 389.7,214.9 388.3,213.8 386.4,213.2 384.2,212.9Z M381.3,226.3 382.5,216.0 383.1,216.0 383.8,215.9 384.4,215.9 385.0,216.0 386.6,216.8 387.6,218.1 388.1,219.7 388.0,221.5 387.4,223.5 386.4,224.9 385.1,225.8 383.4,226.2Z" fill="#fff"/><path fill-rule="evenodd" d="M403.7,226.4 397.1,226.4 397.5,222.4 403.2,222.4 403.6,219.4 397.8,219.4 398.3,215.9 404.6,215.9 404.8,212.9 395.0,212.9 393.4,229.3 403.3,229.3Z" fill="#fff"/><path fill-rule="evenodd" d="M416.1,216.9 417.6,214.4 416.0,213.4 414.3,212.8 412.6,212.6 410.9,212.8 409.4,213.5 408.2,214.5 407.3,215.9 407.0,217.7 407.0,218.3 407.1,218.9 407.2,219.4 407.5,220.0 408.7,221.2 410.3,222.1 412.0,222.9 413.2,223.7 413.6,224.9 413.1,226.0 412.0,226.5 410.7,226.6 409.5,226.3 408.9,226.0 408.3,225.6 407.8,225.2 407.2,224.9 406.8,225.6 406.4,226.3 406.0,227.0 405.7,227.8 406.4,228.2 407.1,228.6 407.8,229.0 408.5,229.3 410.4,229.6 412.2,229.5 414.0,228.9 415.5,228.0 416.6,226.7 417.2,225.1 417.1,223.1 416.1,221.3 414.5,220.1 412.6,219.3 411.1,218.5 410.5,217.4 410.6,216.9 410.7,216.6 411.0,216.2 411.3,216.0 412.5,215.6 413.8,215.7 415.0,216.3Z" fill="#fff"/><path fill-rule="evenodd" d="M420.8,212.9 419.0,229.3 424.4,229.3 426.5,229.1 428.4,228.4 429.9,227.4 431.2,226.1 432.2,224.5 432.9,222.9 433.2,221.1 433.3,219.4 432.9,217.7 432.3,216.2 431.3,214.9 429.9,213.8 428.1,213.2 426.0,212.9Z M422.8,226.2 424.0,216.0 426.2,216.1 427.9,216.5 429.0,217.5 429.5,219.1 429.4,221.4 428.9,223.4 427.9,224.8 426.6,225.8 424.8,226.2Z" fill="#fff"/><path fill-rule="evenodd" d="M445.3,226.4 438.7,226.4 439.1,222.4 444.7,222.4 445.1,219.4 439.4,219.4 439.8,215.9 446.3,215.9 446.5,212.9 436.6,212.9 434.8,229.3 444.9,229.3Z" fill="#fff"/><path fill-rule="evenodd" d="M464.7,212.5 461.8,212.5 456.9,214.9 456.7,217.8 460.2,216.5 457.6,229.3 461.3,229.3Z" fill="#fff"/><path fill-rule="evenodd" d="M473.9,222.8 472.9,224.4 471.6,225.5 470.2,226.2 468.5,226.4 466.6,226.1 466.3,226.9 466.1,227.6 465.9,228.4 465.7,229.2 467.9,229.5 469.8,229.4 471.7,228.9 473.3,228.1 474.8,226.9 476.1,225.5 477.1,223.9 477.9,222.3 478.5,220.6 478.8,218.9 478.8,217.3 478.5,215.8 477.9,214.5 476.9,213.5 475.9,212.9 474.9,212.6 473.8,212.4 472.7,212.4 470.8,212.8 469.2,213.6 467.9,214.8 466.9,216.2 466.3,217.7 466.1,219.2 466.4,220.7 467.0,221.9 468.1,222.9 469.7,223.4 470.7,223.5 471.8,223.3 472.9,223.1Z M473.0,220.5 471.2,220.4 470.2,219.4 470.0,217.9 470.7,216.4 472.1,215.5 473.8,215.6 474.8,216.6 475.0,218.1 474.4,219.5Z" fill="#fff"/><path fill-rule="evenodd" d="M485.0,219.0 486.2,217.5 487.4,216.4 488.8,215.8 490.5,215.6 492.4,215.6 492.9,212.7 490.7,212.5 488.6,212.8 486.8,213.4 485.1,214.4 483.7,215.6 482.5,217.0 481.5,218.5 480.8,220.2 480.3,221.8 480.0,223.5 480.1,225.0 480.4,226.5 481.0,227.7 482.0,228.6 483.0,229.2 484.1,229.5 485.3,229.6 486.5,229.5 488.4,229.0 490.0,228.1 491.2,226.9 492.1,225.5 492.6,224.0 492.7,222.5 492.4,221.1 491.7,219.9 490.6,219.0 489.0,218.5 488.0,218.4 487.0,218.5 486.0,218.8Z M487.3,226.2 485.5,226.6 484.3,225.8 483.8,224.4 484.1,222.8 485.4,221.6 487.2,221.3 488.4,222.0 488.9,223.4 488.5,225.0Z" fill="#fff"/><path fill-rule="evenodd" d="M500.4,229.6 501.5,229.4 502.6,229.1 503.6,228.7 504.6,228.0 505.6,227.0 506.5,225.6 507.3,224.0 507.9,222.3 508.2,220.5 508.4,218.7 508.2,217.1 507.8,215.5 507.1,214.2 506.0,213.2 504.5,212.6 502.6,212.5 500.7,212.8 499.1,213.6 497.9,214.7 496.8,216.1 496.0,217.7 495.4,219.4 495.0,221.1 494.8,222.9 494.8,224.7 495.2,226.3 495.9,227.7 496.9,228.8 498.4,229.5Z M501.6,226.3 501.3,226.4 500.9,226.5 500.5,226.5 500.2,226.5 498.9,225.7 498.5,224.3 498.6,222.6 498.8,221.1 499.1,219.6 499.6,218.1 500.3,216.7 501.5,215.8 503.1,215.6 504.0,216.3 504.5,217.8 504.5,219.7 504.2,221.8 503.5,223.8 502.7,225.4Z" fill="#fff"/><path fill-rule="evenodd" d="M524.7,211.1 521.8,211.1 517.3,231.5 520.2,231.5Z" fill="#d80a18"/><path fill-rule="evenodd" d="M544.7,226.3 537.3,226.3 538.1,222.2 544.4,222.2 545.0,219.2 538.8,219.2 539.5,215.6 546.7,215.6 547.3,212.5 536.5,212.5 533.0,229.3 544.1,229.3Z" fill="#fff"/><path fill-rule="evenodd" d="M554.1,211.8 550.5,211.8 546.9,229.3 550.6,229.3Z" fill="#fff"/><path fill-rule="evenodd" d="M565.5,228.0 564.4,225.7 563.5,226.1 562.5,226.5 561.6,226.8 560.5,226.8 559.4,226.6 558.7,226.0 558.3,225.2 558.1,224.1 566.8,224.1 567.2,221.7 567.0,219.9 566.3,218.4 565.3,217.3 564.1,216.6 562.6,216.3 561.0,216.4 559.5,216.9 558.0,217.7 556.6,218.8 555.5,220.3 555.1,221.2 554.7,222.1 554.5,223.0 554.4,224.0 554.6,225.9 555.2,227.4 556.2,228.5 557.5,229.2 559.1,229.6 560.7,229.6 562.4,229.3 564.0,228.8Z M558.5,221.8 558.9,220.8 559.5,219.9 560.4,219.4 561.4,219.1 562.6,219.3 563.3,219.8 563.6,220.6 563.7,221.8Z" fill="#fff"/><path fill-rule="evenodd" d="M572.3,213.8 575.8,213.4 575.3,216.7 578.4,216.7 577.8,219.6 574.6,219.6 573.3,225.5 573.3,226.1 573.4,226.4 573.8,226.5 574.3,226.6 576.3,226.5 575.8,229.2 575.1,229.4 574.4,229.5 573.6,229.6 572.8,229.6 571.3,229.4 570.2,228.6 569.7,227.4 569.8,225.5 571.1,219.6 569.0,219.5 569.6,216.7 571.6,216.7Z" fill="#fff"/><path fill-rule="evenodd" d="M588.4,219.7 589.1,216.5 587.7,216.5 586.6,216.7 585.5,217.2 584.4,218.0 584.3,216.7 580.9,216.7 578.3,229.3 582.1,229.3 583.3,223.2 584.0,221.4 585.1,220.3 586.5,219.9Z" fill="#fff"/><path fill-rule="evenodd" d="M594.8,229.6 596.7,229.3 598.4,228.6 599.8,227.7 601.0,226.4 601.8,225.1 602.4,223.6 602.6,222.1 602.6,220.6 602.1,219.2 601.4,218.1 600.2,217.1 598.7,216.5 596.8,216.3 594.9,216.6 593.2,217.2 591.8,218.2 590.7,219.4 589.8,220.8 589.2,222.3 589.0,223.9 589.0,225.4 589.4,226.7 590.2,227.9 591.3,228.8 592.9,229.4Z M595.5,226.7 593.8,226.4 592.9,225.2 592.8,223.4 593.4,221.5 594.5,220.0 596.1,219.3 597.9,219.6 598.7,220.9 598.8,222.6 598.2,224.5 597.1,226.0Z" fill="#fff"/><path fill-rule="evenodd" d="M592.6,215.4 596.4,211.5 599.3,211.5 601.6,215.4 598.8,215.4 597.4,213.7 595.3,215.4Z" fill="#fff"/><path fill-rule="evenodd" d="M609.7,217.9 609.6,216.7 606.2,216.7 603.6,229.3 607.3,229.3 608.7,222.6 609.1,221.5 609.6,220.5 610.5,219.8 611.6,219.4 612.9,219.6 613.5,220.4 613.6,221.5 613.4,222.7 612.1,229.3 615.8,229.3 617.3,222.0 617.5,220.4 617.4,218.9 616.8,217.7 615.5,216.7 614.0,216.3 612.5,216.5 611.0,217.1Z" fill="#fff"/><path fill-rule="evenodd" d="M625.2,216.7 621.5,216.7 618.9,229.3 622.6,229.3Z" fill="#fff"/><path fill-rule="evenodd" d="M625.0,214.8 626.1,213.5 625.8,212.2 624.5,211.4 622.9,211.7 621.9,213.1 622.1,214.4 623.3,215.2Z" fill="#fff"/><path fill-rule="evenodd" d="M637.0,227.9 636.0,225.4 635.6,225.7 635.1,226.0 634.7,226.2 634.3,226.4 632.4,226.6 631.1,226.0 630.3,224.7 630.3,222.8 630.8,221.4 631.8,220.2 633.1,219.5 634.6,219.4 635.3,219.5 635.9,219.8 636.5,220.1 637.0,220.4 638.8,217.9 638.3,217.6 637.8,217.3 637.3,217.0 636.8,216.8 635.1,216.4 633.4,216.4 631.8,216.8 630.3,217.5 629.0,218.5 627.9,219.8 627.0,221.2 626.5,222.8 626.4,224.9 626.8,226.6 627.7,228.0 628.9,228.9 630.4,229.5 632.1,229.6 633.8,229.4 635.5,228.8Z" fill="#fff"/><path fill-rule="evenodd" d="M646.9,228.3 647.2,229.3 650.3,229.3 651.6,222.5 651.8,220.6 651.6,218.9 650.7,217.5 648.9,216.6 646.9,216.3 645.1,216.6 643.3,217.1 641.5,217.8 642.1,220.3 643.0,220.0 643.9,219.6 644.8,219.4 645.8,219.2 646.9,219.3 647.6,219.6 648.0,220.3 648.3,221.3 646.5,221.5 644.7,221.6 642.9,221.9 641.3,222.5 640.1,223.6 639.4,225.5 639.4,227.4 640.2,228.7 641.6,229.4 643.3,229.5 645.1,229.2Z M643.2,226.7 643.0,225.8 643.1,225.1 643.5,224.4 644.3,223.9 645.1,223.7 646.0,223.7 646.8,223.8 647.7,223.8 647.5,224.7 647.3,225.4 646.9,226.0 646.2,226.5 645.4,226.8 644.7,226.9 644.0,226.8Z" fill="#fff"/><path d="M288.6,263.4L736.0,263.4" stroke="#c8231b" stroke-width="1.6" marker-start="url(#a)" marker-end="url(#a)"/><g transform="translate(512.3,263.4)"><rect x="-42.0" y="-13.6" width="83.9" height="27.3" fill="#fff"/><text text-anchor="middle" y="7.7" font-size="22" font-weight="700" fill="#c8231b">3,61 m</text></g><path d="M770.0,89.6L770.0,238.4" stroke="#c8231b" stroke-width="1.6" marker-start="url(#a)" marker-end="url(#a)"/><g transform="translate(770.0,164.0) rotate(-90)"><rect x="-42.0" y="-13.6" width="83.9" height="27.3" fill="#fff"/><text text-anchor="middle" y="7.7" font-size="22" font-weight="700" fill="#c8231b">1,20 m</text></g></svg></div>
+  <p class="note">Desenho em escala, na telha de 7,94 × 2,00 m do projeto. A OLLI confere as medidas no local antes de produzir.</p>
+</div></section>
 <div class="tick" aria-hidden="true" style="background:var(--ink);color:#fff"><div id="tk2"></div></div>
+<div id="lbx" role="dialog" aria-label="Imagem em tela cheia"><img alt=""></div>
+<style>#lbx{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.94);display:none;place-items:center;padding:14px;cursor:zoom-out}#lbx.on{display:grid}#lbx img{max-height:94vh;background:#fff}.cmp img,.dt img{cursor:zoom-in}</style>
 <style>
 .inv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:30px}
 @media(max-width:780px){.inv{grid-template-columns:minmax(0,1fr)}}
@@ -254,13 +230,9 @@ header.top nav a:hover{color:var(--sky)}
 <section class="band" id="investimento"><div class="wrap">
   <div class="kick">Investimento</div>
   <h2>O valor da <b>proposta</b></h2>
-  <p class="lead">Cada valor já inclui as três partes, com material, fabricação e instalação. O que muda é o tamanho da logo da fachada.</p>
-  <div class="inv t3">
-    <div class="card"><div class="n">Parte 1</div><h3>Logo da fachada</h3><ul><li>4,45 m ou 3,35 m de largura</li><li>Frente acesa e brilho em volta</li><li>Acende sozinha à noite</li></ul></div>
-    <div class="card"><div class="n">Parte 2</div><h3>Logo interna</h3><ul><li>2,20 × 0,75 m</li><li>Fundo branco e LED por dentro</li></ul></div>
-    <div class="card"><div class="n">Parte 3</div><h3>Placa da entrada</h3><ul><li>Acrílico cristal com prolongadores</li><li>Arte com o texto da loja</li></ul></div>
-  </div>
-  <div class="s2"><div class="sum"><span>Opção 1: logo de 4,45 × 1,48 m</span><b>R$ 15.350,00</b><span>Tamanho do projeto</span><a class="btn p" id="ap1" target="_blank" rel="noopener" href="#">Aprovar a opção 1</a></div><div class="sum"><span>Opção 2: logo de 3,35 × 1,12 m</span><b>R$ 14.350,00</b><span>Economia de R$ 1.000,00</span><a class="btn p" id="ap2" target="_blank" rel="noopener" href="#">Aprovar a opção 2</a></div></div>
+  <p class="lead">Um valor só para as duas partes, com material, fabricação e instalação.</p>
+  <div class="inv"><div class="card"><div class="n">Parte 1</div><h3>Luminoso da fachada</h3><ul><li>3,61 × 1,20 m, com 10 cm de profundidade</li><li>Letras em branco e vermelho, acesas</li><li>Acende sozinho quando escurece</li></ul></div><div class="card"><div class="n">Parte 2</div><h3>Logo interna</h3><ul><li>2,20 × 0,75 m, na parede do balcão</li><li>Fundo branco e LED por dentro</li></ul></div></div>
+  <div class="sum" style="margin-top:4px"><span>Luminoso da fachada + logo interna</span><b>R$ 9.900,00</b><span>Tudo fabricado e instalado</span><a class="btn p" id="ap1" target="_blank" rel="noopener" href="#" style="position:relative;margin-top:16px;min-height:54px">Aprovar proposta</a></div>
   <div class="cta"><a class="btn g" id="ofe" target="_blank" rel="noopener" href="#">Fazer uma oferta</a></div>
   <p class="note">Os botões abrem uma conversa no WhatsApp da Oficina OLLI: (62) 99900-5775.</p>
   <a class="dl" href="Proposta-TV-SOM-Oficina-OLLI.pdf" download target="_blank" rel="noopener"><span class="ic" aria-hidden="true">↓</span><span class="tx"><b>Baixe a proposta em PDF</b><small>O resumo desta página, para guardar, imprimir ou encaminhar.</small></span><span class="go">Baixar PDF</span></a>
@@ -281,7 +253,7 @@ header.top nav a:hover{color:var(--sky)}
 <section class="band" id="incluso" style="background:var(--bg2)"><div class="wrap">
   <div class="kick">A proposta</div>
   <h2>O que <b>está incluso</b></h2>
-  <p class="lead">A Oficina OLLI cuida da comunicação visual. O restante aparece nas imagens só para mostrar o conjunto pronto.</p>
+  <p class="lead">Esta proposta é do luminoso da fachada e da logo interna. O restante aparece nas imagens só para mostrar o conjunto pronto.</p>
   <div class="inc"><div class="box"><h3>Está incluso</h3><ul id="li1"></ul></div><div class="box o"><h3>Não está incluso</h3><ul id="li2"></ul></div></div>
   <style>
   .ori{margin-top:40px}
@@ -294,10 +266,8 @@ header.top nav a:hover{color:var(--sky)}
   </style>
   <div class="ori"><h3>O que precisa estar pronto</h3>
     <ol>
-      <li><b>Pontos de energia</b>Um ponto atrás da logo da fachada e um atrás da logo interna, feitos pelo eletricista.</li>
-      <li><b>Fixação da fachada</b>Na visita, a OLLI confere os pontos para prender a logo no revestimento azul.</li>
-      <li><b>Parede interna</b>Pintada e seca antes da instalação da logo.</li>
-      <li><b>Texto da placa</b>Lista de serviços, horário e telefone confirmados por você antes da produção.</li>
+      <li><b>Pontos de energia</b>Um atrás do luminoso, na telha da frente, e um atrás da logo interna, feitos pelo eletricista.</li>
+      <li><b>Visita da OLLI</b>Para medir a telha e ver onde prender a caixa.</li>
     </ol>
   </div>
 </div></section>
@@ -313,16 +283,16 @@ footer{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-cont
 footer .id{display:flex;gap:12px;align-items:center;color:#fff}
 </style>
 <section class="end"><img src="img/noite.jpg" alt="Fachada da TV SOM à noite"><div class="t"><h2>Desde 1960, <b>agora acesa</b>.</h2></div></section>
-<footer><span class="id"><svg class="olli" viewBox="0 0 2420 1790" role="img" aria-label="Oficina OLLI"><use href="#olli"/></svg>Oficina OLLI · Itapuranga, GO</span><span>TV SOM · Proposta de comunicação visual · Projeto de arquitetura: Nathalia Souza Queiroz</span></footer>
+<footer><span class="id"><svg class="olli" viewBox="0 0 2420 1790" role="img" aria-label="Oficina OLLI"><use href="#olli"/></svg>Oficina OLLI · Itapuranga, GO</span><span>TV SOM · Luminoso da fachada e logo interna · Projeto de arquitetura: Nathalia Souza Queiroz</span></footer>
 <audio id="trilha" src="audio/trilha.mp3" loop preload="auto"></audio>
 <script>
 {
 const WHATS='5562999005775',$=s=>document.querySelector(s);
 const H=[
- {img:'noite',p:'62% 40%',o:'60% 30%',z:1,n:'O projeto',t:'O projeto.',d:'A TV SOM com logo nova na fachada, logo na recepção e placa na entrada.'},
- {img:'z-fachada',p:'50% 40%',o:'50% 40%',z:1.05,n:'A fachada',t:'A logo <b>acesa</b>.',d:'Frente iluminada e brilho em volta, em dois tamanhos: 4,45 m ou 3,35 m.'},
- {img:'interna',p:'46% 20%',o:'50% 14%',z:1.1,n:'A recepção',t:'A logo da <b>recepção</b>.',d:'2,20 m na parede do balcão, com fundo branco e LED por dentro.'},
- {img:'z-placa',p:'50% 50%',o:'50% 50%',z:1.05,n:'A entrada',t:'A <b>placa</b>.',d:'Acrílico cristal com os serviços, o horário e o contato da loja.'}];
+ {img:'noite',p:'62% 20%',o:'60% 20%',z:1,n:'A fachada',t:'A nova <b>fachada</b>.',d:'Uma caixa luminosa com a marca da TV SOM, no centro da telha da frente.'},
+ {img:'z-dia',p:'50% 50%',o:'50% 50%',z:1.04,n:'De dia',t:'De dia, <b>aparece</b>.',d:'Fundo azul escuro, com as letras em branco e vermelho.'},
+ {img:'z-fachada',p:'50% 50%',o:'50% 50%',z:1.04,n:'De noite',t:'De noite, <b>acende</b>.',d:'As letras acendem inteiras e dá para ler de longe.'},
+ {img:'interna',p:'46% 20%',o:'50% 14%',z:1.05,n:'A recepção',t:'A logo da <b>recepção</b>.',d:'2,20 m na parede do balcão, com fundo branco e LED por dentro.'}];
 $('#slides').innerHTML=H.map((h,k)=>`<div class="sl${k?'':' on'}"><img src="img/${h.img}.jpg" alt="" style="--p:${h.p};--o:${h.o};--z:${h.z}"></div>`).join('');
 $('#hd').innerHTML=H.map((h,k)=>`<span class="${k?'':'on'}">${h.n}</span>`).join('');$('#hp').textContent=H[0].d;
 const sls=[...document.querySelectorAll('#slides .sl')],dts=[...document.querySelectorAll('#hd span')],hs=$('#historia');let hc=0;
@@ -330,36 +300,20 @@ addEventListener('scroll',()=>{const r=hs.getBoundingClientRect(),tot=hs.offsetH
  if(k!==hc){hc=k;sls.forEach((s,j)=>s.classList.toggle('on',j===k));dts.forEach((d,j)=>d.classList.toggle('on',j===k));$('#hn').textContent='0'+(k+1)+' / 04';$('#ht').innerHTML=H[k].t;$('#hp').textContent=H[k].d}
  const d=document.documentElement;$('#prog').style.width=(d.scrollTop/(d.scrollHeight-innerHeight)*100)+'%'},{passive:true});
 const tk=a=>a.map(x=>`<span>${x}</span><span><i>●</i></span>`).join('').repeat(8);
-$('#tk1').innerHTML=tk(['TV SOM','DESDE 1960','LOGO COM LED','LOGO INTERNA','PLACA EM ACRÍLICO']);$('#tk2').innerHTML=tk(['OFICINA OLLI','TV SOM','AGORA ACESA']);
-const P=[
- {x:60.5,y:23,z:2.1,t:'Logo da fachada',d:'Caixa com face em acrílico, lateral em ACM e LED por dentro e atrás. 4,45 m ou 3,35 m de largura, à sua escolha.',i:1},
- {x:44,y:55,z:3.4,t:'Logo interna',d:'2,20 × 0,75 m na parede do balcão. Na execução ela leva fundo branco e LED por dentro.',i:1},
- {x:58.5,y:66,z:2.8,t:'Placa da entrada',d:'Acrílico cristal com adesivo recortado e prolongadores em inox, cerca de 0,90 × 1,50 m.',i:1},
- {x:20,y:24,z:1.8,t:'Revestimento azul',d:'Já está pronto no local e não entra no valor. A pintura das paredes também não.',i:0},
- {x:71,y:67,z:2.4,t:'Móveis, iluminação e portas',d:'Aparecem só para mostrar o conjunto.',i:0}];
-const st=$('#stage'),zm=$('#zm');let cur=-1,tt=null;
-st.insertAdjacentHTML('beforeend',P.map((p,k)=>`<button class="hs${p.i?'':' o'}" style="left:${p.x}%;top:${p.y}%" data-k="${k}" aria-label="${k+1}. ${p.t}">${k+1}</button>`).join(''));
-const hb=[...st.querySelectorAll('.hs')];
-function show(k){cur=(k+P.length)%P.length;const p=P[cur];zm.style.transformOrigin=p.x+'% '+p.y+'%';zm.style.transform='scale('+p.z+')';st.classList.add('z');hb.forEach((b,j)=>b.classList.toggle('on',j===cur));
- $('#ic').textContent=(cur+1)+' / '+P.length;$('#it').textContent=p.t;$('#id').textContent=p.d;const g=$('#ig');g.textContent=p.i?'Incluso':'Não incluso';g.className='tag '+(p.i?'in':'out')}
-function stopT(){clearInterval(tt);tt=null;$('#tour').textContent='Fazer o tour'}
-function reset(){zm.style.transform='scale(1)';st.classList.remove('z');stopT()}
-hb.forEach(b=>b.onclick=e=>{e.stopPropagation();stopT();show(+b.dataset.k)});
-$('#nx').onclick=()=>{stopT();show(cur+1)};$('#pv').onclick=()=>{stopT();show(cur-1)};$('#rs').onclick=reset;
-st.onclick=()=>{if(st.classList.contains('z'))reset()};
-$('#tour').onclick=e=>{if(tt){stopT();return}show(0);e.target.textContent='Parar o tour';tt=setInterval(()=>{if(cur===P.length-1){reset();return}show(cur+1)},3800)};
+$('#tk1').innerHTML=tk(['TV SOM','DESDE 1960','CAIXA LUMINOSA','ACM E ACRÍLICO','ACENDE SOZINHA']);$('#tk2').innerHTML=tk(['OFICINA OLLI','TV SOM','AGORA ACESA']);
 const dn=v=>{$('#dn').classList.toggle('n',v);$('#bN').setAttribute('aria-pressed',v);$('#bD').setAttribute('aria-pressed',!v)};$('#bD').onclick=()=>dn(false);$('#bN').onclick=()=>dn(true);
 const li=(i,a)=>a.map(p=>`<li><i>${i?'✓':'—'}</i><div><b>${p[0]}</b><br><span style="color:var(--soft);font-size:15px">${p[1]}</span></div></li>`).join('');
-$('#li1').innerHTML=li(1,[['Logo da fachada','No tamanho escolhido, 4,45 m ou 3,35 m, com LED na frente e brilho em volta.'],['Logo interna','2,20 × 0,75 m, com fundo branco e LED.'],['Placa da entrada','Acrílico cristal com a arte e os prolongadores.'],['Fabricação e instalação','Com conferência das medidas no local antes de produzir.']]);
-$('#li2').innerHTML=li(0,[['Revestimento azul da fachada','Já está pronto no local. A logo vai ser presa nele.'],['Pintura de parede','As paredes vêm prontas e pintadas.'],['Parte elétrica','Os pontos de energia são do eletricista. A OLLI liga as logos nos pontos prontos.'],['Móveis, prateleiras e iluminação da loja','Aparecem nas imagens só para mostrar o conjunto.']]);
+$('#li1').innerHTML=li(1,[['Luminoso da fachada','3,61 × 1,20 m, em ACM azul brilho, com letras em acrílico branco e vermelho.'],['Logo interna','2,20 × 0,75 m, com fundo branco e LED por dentro.'],['Relé fotocélula','Liga e desliga a luz da fachada sozinho.'],['Fabricação e instalação','Com as medidas conferidas no local.']]);
+$('#li2').innerHTML=li(0,[['Telha da fachada e pintura','Já estão prontas no local.'],['Pontos de energia','Ficam com o eletricista. A OLLI liga nos pontos prontos.'],['Placa da entrada','Pode ser orçada à parte.'],['Móveis e iluminação da loja','Aparecem só para mostrar o conjunto.']]);
 const wa=t=>'https://wa.me/'+WHATS+'?text='+encodeURIComponent(t);
-$('#ap1').href=wa('Olá, Gustavo! Vi a proposta da TV SOM e quero aprovar a opção 1, logo de 4,45 m, R$ 15.350,00.');$('#ap2').href=wa('Olá, Gustavo! Vi a proposta da TV SOM e quero aprovar a opção 2, logo de 3,35 m, R$ 14.350,00.');$('#ofe').href=wa('Olá, Gustavo! Vi a proposta da TV SOM e quero fazer uma oferta.');
-const lb=$('#lbx');document.addEventListener('click',e=>{const t=e.target;if(t.tagName==='IMG'&&t.closest('.mk,.part,.op')){lb.querySelector('img').src=t.src;lb.classList.add('on')}});lb.onclick=()=>lb.classList.remove('on');
+$('#ap1').href=wa('Olá, Gustavo! Vi a proposta da TV SOM e quero aprovar o luminoso da fachada e a logo interna, R$ 9.900,00.');$('#ofe').href=wa('Olá, Gustavo! Vi a proposta da TV SOM e quero fazer uma oferta.');
+const lb=$('#lbx');document.addEventListener('click',e=>{const t=e.target;if(t.tagName==='IMG'&&t.closest('.cmp,.dt')){lb.querySelector('img').src=t.src;lb.classList.add('on')}});lb.onclick=()=>lb.classList.remove('on');
 addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
 const au=$('#trilha'),sb=$('#som');let on=false;
 function setS(v){on=v;sb.textContent=v?'♪ Som ligado':'♪ Som';sb.setAttribute('aria-pressed',v)}
 function play(){au.volume=0;const r=au.play();if(r&&r.then)r.then(()=>{setS(true);let v=0;const f=setInterval(()=>{v+=.01;au.volume=Math.min(v,.2);if(v>=.2)clearInterval(f)},120)}).catch(()=>setS(false))}
 sb.onclick=()=>{if(on){au.pause();setS(false)}else play()};
+document.querySelectorAll('.vd video').forEach(v=>v.addEventListener('play',()=>{if(on){au.pause();setS(false)}document.querySelectorAll('.vd video').forEach(o=>{if(o!==v)o.pause()})}));
 $('#eSom').onclick=()=>{$('#gate').classList.add('off');play()};$('#eMudo').onclick=()=>$('#gate').classList.add('off');
 }
 </script>
